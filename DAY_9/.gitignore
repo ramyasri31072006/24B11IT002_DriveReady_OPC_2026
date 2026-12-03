@@ -1,0 +1,10 @@
+
+.env
+credentials.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+team.log
+data/chroma/
+data/repair_requests.csv
